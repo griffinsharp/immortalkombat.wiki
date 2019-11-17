@@ -1,6 +1,6 @@
 ###  Backend: nodeJS, expressJS, MongoDB
 
-MongoDB was our groups first introduction to a non-SQL relational database. MongoDB excels in low-latency real time communication, is highly accessible in terms of data transfer, and is very quick to setup. It's preferred for apps that need seamless, real time communication and consist of simple relationships. 
+MongoDB was our groups first introduction to a non-SQL relational database. MongoDB excels in low-latency real time communication, is highly accessible in terms of data transfer, with a very quick setup time. It's preferred for apps that need seamless, real time communication and consist of simple relationships. 
 
 Express will be the backend framework since its extremely lightweight, minimal web-server for Node.js. The middleware supplied by express makes setting up API endpoints 
 
