@@ -1,6 +1,6 @@
 ## Group Members & Work Breakdown
 
-November 18 - 25
+Project Timeline: November 18 - 25
 
 **Griffin Sharp**,
 **Chanakya Valluri**,
