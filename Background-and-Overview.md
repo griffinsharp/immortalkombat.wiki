@@ -1,3 +1,9 @@
+## Background and Overview
+
+ImmortalKombat is a web-based, real-time fighting game that applies newer, more readily available software and hardware to the old style fighter games that we all know and love. After playing these older games on deprecated consoles, our group thought we could make a desktop version that utilized our cellphones as the input devices and a desktop to display the game itself. 
+
+ImmortalKombat will utilize the MERN stack: MongoDB, expressJS, reactJS, and nodeJS. 
+
 ### PROJECT FLOW (TOP TO BOTTOM):
 
 ### create.immortalkombat.com
