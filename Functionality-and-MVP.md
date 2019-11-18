@@ -6,6 +6,7 @@
    - [ ] Render game sprites to the canvas that change with the game's logic.
    - [ ] Rendering events in real time between both players to see changes in real time. 
    - [ ] Production README
+   - [ ] Deployment to Heroku
 
 #### Bonus Features
    - [ ] Real time communication between desktop browser and mobile browser.
