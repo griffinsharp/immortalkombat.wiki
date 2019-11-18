@@ -12,3 +12,4 @@
    - [ ] Real time communication between desktop browser and mobile browser.
    - [ ] Connect to the game via QR code that serves the game ID
    - [ ] Display game status on mobile
+   - [ ] Player select screen and 1 player vs computer version
