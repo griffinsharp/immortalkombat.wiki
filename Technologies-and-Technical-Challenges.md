@@ -13,3 +13,5 @@ On the frontend of our app, we decided to utilize React with Redux to manage and
 We will be incorporating websockets that will allow players to communicate with the game in real time.
 The game will create new rooms for each game through websockets and two players can connect to a single room and upon the established connection players can send game inputs in real time.
 We will be displaying the real time changes by processing the game inputs of the players and show it in the game window.
+
+### Wireframe
