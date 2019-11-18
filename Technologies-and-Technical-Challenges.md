@@ -1,3 +1,5 @@
+## Technologies and Technical Challenges
+
 ###  Backend: nodeJS, expressJS, MongoDB
 
 Node simply gives our project the speed of the Chrome's V8 engine, able to develop our app in Javascript in a scalable manner. It's lightweight, efficient, and perfect for getting a web-app off the ground and running quickly. 
